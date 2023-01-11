@@ -51,4 +51,5 @@
 > Kossow: Pretty much all of your tools for doing MAXC and everything were running on Novas?
 > 
 > Thacker: Correct. All the debugging stuff for the Alto itself ran on a Nova, but we never really thought about using them as part of a distributed system, and the POLOS, PARC Online Office System Group, which built the system out of a multiplicity of Novas had that idea in the beginning. The Nova had kind of a clunky network for interconnecting something like 16 machines.
->
+
+Source: http://archive.computerhistory.org/resources/text/Oral_History/Thacker_Charles/Thacker_Charles_1.oral_history.2007.1026581226.pdf

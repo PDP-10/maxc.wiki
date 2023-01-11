@@ -30,4 +30,6 @@
 > 
 > Spicer: Wow, yeah, he's in a league of [his own]…
 > 
-> Kay: That was one of the most amazing things I've ever seen because the learning curve he… and the whole MAXC was done within that first year. 
+> Kay: That was one of the most amazing things I've ever seen because the learning curve he… and the whole MAXC was done within that first year.
+
+Source: https://archive.computerhistory.org/resources/access/text/2016/08/102658340-05-01-acc.pdf
